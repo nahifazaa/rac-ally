@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#102340" />
+  <rect x="28" y="28" width="456" height="456" rx="76" stroke="#C8A95B" stroke-width="3" stroke-opacity="0.45" />
+  <!-- Geometric eight-point star subtle frame -->
+  <path
+    d="M256 84L292 148L364 148L328 212L364 276L292 276L256 340L220 276L148 276L184 212L148 148L220 148L256 84Z"
+    stroke="#C8A95B"
+    stroke-width="2.5"
+    stroke-opacity="0.35"
+  />
+  <!-- Pointed arch sanctuary motif -->
+  <path
+    d="M156 388V234C156 172 204 128 256 106C308 128 356 172 356 234V388"
+    stroke="#FFFFFF"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M196 388V248C196 204 226 172 256 156C286 172 316 204 316 248V388"
+    stroke="#C8A95B"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Open book base -->
+  <path
+    d="M180 338C206 328 232 332 256 346C280 332 306 328 332 338"
+    stroke="#FFFFFF"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+</svg>
